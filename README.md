@@ -22,14 +22,18 @@
   <img src="assets/screenshots/hero.webp" alt="Lock screen, Home, Control Center, Chats in the light theme, and Home with an aurora wallpaper" width="100%">
 </p>
 
+<p align="center">
+  Runs on any phone with a LineageOS 22, 23 or 24 build (Android 15–17). <a href="https://wiki.lineageos.org/devices/">Find your phone on LineageOS</a>.
+</p>
+
 ## About
 
 enzimOS Mobile turns a rooted LineageOS phone into a Linux phone without giving up its hardware. Android stays underneath and keeps what it is good at: the modem, calls, the camera, the fingerprint sensor, sleep and the vendor GPU drivers. Everything you see is a native Wayland session: an Arch Linux ARM system with the enzimOS phone shell and the same Rust apps as [enzimOS on the desktop](https://github.com/enz1m/enzimOS), adapted to a phone screen.
 
-Because the hardware runs on its own drivers, it works the way it does on Android, without waiting for mainline Linux support for each phone.
+Because the hardware runs on its own drivers, it works the way it does on Android, without waiting for mainline Linux support for each phone. That is also why there is no device list of its own: if LineageOS 22, 23 or 24 runs on a phone, enzimOS Mobile installs on top of it.
 
 > [!WARNING]
-> enzimOS Mobile is a **developer pre-alpha**. It is tested on two phones: Xiaomi Mi 10T Pro (Snapdragon 865, Adreno 650) and Pixel 6 Pro (Tensor, Mali-G78), on LineageOS 22–24 (Android 15–17). Back up the phone first.
+> enzimOS Mobile is a **developer pre-alpha**. So far it has been tested on two phones: Xiaomi Mi 10T Pro (Snapdragon 865, Adreno 650) and Pixel 6 Pro (Tensor, Mali-G78). Back up the phone first.
 
 ## Screenshots
 
