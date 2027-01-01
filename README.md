@@ -194,6 +194,10 @@ git clone https://github.com/enz1m/enzimos-mobile-installer ~/enzim_mobile/os/en
 - **What's new:** [CHANGELOG.md](https://github.com/enz1m/enzimos-mobile-installer/blob/main/docs/CHANGELOG.md).
 - **enzimOS on the desktop:** [enzimOS](https://github.com/enz1m/enzimOS).
 
+## Community
+
+Questions, ideas or something to show? Join the [enzimOS forum](https://forum.enzim.dev).
+
 ## Contact
 
 [hello@enzim.dev](mailto:hello@enzim.dev)
